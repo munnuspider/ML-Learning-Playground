@@ -18,7 +18,7 @@ Tech Stack & Key Features:
 -Encoding & Scaling: Implemented OneHotEncoding for categorical variables (neighborhoods, building types) and scaled features for optimal model performance.
 -Model Pipeline: Built and tuned regression model (Linear Regression) using scikit-learn, evaluating success via Mean Absolute Error (MAE) and R2 scores.
 
-## SmartCart Customer Clustering
+# SmartCart Customer Clustering
 
 An unsupervised ML project that segments 2,240 supermarket customers into distinct groups based on demographics, income and purchasing behaviour, so each group can be targeted with the right marketing strategy.
 
